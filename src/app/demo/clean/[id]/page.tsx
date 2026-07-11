@@ -6,7 +6,11 @@ import { loadDatasetA, loadDatasetB } from "@/lib/demo/load";
 import { buildEmployeeDetail } from "@/lib/demo/derive";
 import { ClarityBadge } from "@/components/clarity/clarity-badge";
 import { CompletenessMeter } from "@/components/clarity/completeness-meter";
-import { ReviewCallout } from "@/components/clarity/review-callout";
+import {
+  EmployeeStatusCallout,
+  GenericReviewCallout,
+  StartDateConflictCallout,
+} from "@/components/clarity/review-drawer";
 
 export async function generateMetadata({
   params,
@@ -14,9 +18,9 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }): Promise<Metadata> {
   const { id } = await params;
-  const { hris } = loadDatasetA();
+  const { hris, ats } = loadDatasetA();
   const { master, skillsResolved } = loadDatasetB();
-  const detail = buildEmployeeDetail(id, hris, master, skillsResolved);
+  const detail = buildEmployeeDetail(id, hris, master, skillsResolved, ats);
   return { title: detail ? detail.fullName : "Employee not found" };
 }
 
@@ -26,10 +30,10 @@ export default async function DemoEmployeeDetailPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const { hris } = loadDatasetA();
+  const { hris, ats } = loadDatasetA();
   const { master, skillsResolved } = loadDatasetB();
 
-  const detail = buildEmployeeDetail(id, hris, master, skillsResolved);
+  const detail = buildEmployeeDetail(id, hris, master, skillsResolved, ats);
   if (!detail) notFound();
 
   return (
@@ -50,9 +54,30 @@ export default async function DemoEmployeeDetailPage({
 
       {detail.flagged && (
         <div className="flex flex-col gap-2">
-          {detail.reviewReasons.map((reason) => (
-            <ReviewCallout key={reason} message={reason} ctaLabel="Review →" />
-          ))}
+          {detail.reviewReasons.map((reason) => {
+            if (reason.startsWith("HRIS/ATS start date conflict")) {
+              return (
+                <StartDateConflictCallout
+                  key={reason}
+                  employeeName={detail.fullName}
+                  hrisStartDate={detail.hrisStartDate}
+                  atsStartDate={detail.atsStartDate}
+                />
+              );
+            }
+            if (reason.startsWith("Employee status:")) {
+              return (
+                <EmployeeStatusCallout
+                  key={reason}
+                  employeeName={detail.fullName}
+                  status={reason.replace("Employee status:", "").trim()}
+                />
+              );
+            }
+            return (
+              <GenericReviewCallout key={reason} message={reason} title="Needs review" />
+            );
+          })}
         </div>
       )}
 

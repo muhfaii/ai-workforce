@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ClarityBadge } from "@/components/clarity/clarity-badge";
 import { CompletenessMeter } from "@/components/clarity/completeness-meter";
-import { ReviewCallout } from "@/components/clarity/review-callout";
+import { GenericReviewCallout } from "@/components/clarity/review-drawer";
 import { SkillConfidenceBar } from "@/components/employee/skill-confidence-bar";
 import { SkillFitStatusPill } from "@/components/employee/skill-fit-status-pill";
 import { Button } from "@/components/ui/button";
@@ -85,10 +85,11 @@ export function EmployeeDetailView({
       {disputedFindings.length > 0 && (
         <div className="flex flex-col gap-2">
           {disputedFindings.map((f) => (
-            <ReviewCallout
+            <GenericReviewCallout
               key={f.id}
               message={`${f.skillName} disputed by branch manager, awaiting HR review`}
-              ctaLabel="Review →"
+              title="Disputed skill finding"
+              description={`${employee.fullName} — ${f.skillName}`}
             />
           ))}
         </div>
@@ -186,9 +187,10 @@ export function EmployeeDetailView({
                   </div>
 
                   {incomplete > 0 && (
-                    <ReviewCallout
+                    <GenericReviewCallout
                       message={`${incomplete} employees have incomplete records`}
-                      ctaLabel="Review →"
+                      title="Incomplete records"
+                      description={plan.decisionStatement}
                     />
                   )}
 

@@ -1,5 +1,5 @@
 import "server-only";
-import type { EmployeeMasterRow, SkillResolvedRow, HrisEmployeeRow } from "./load";
+import type { EmployeeMasterRow, SkillResolvedRow, HrisEmployeeRow, AtsCandidateRow } from "./load";
 import { ClarityTier } from "@/generated/prisma/enums";
 
 // Reuses the app's own Clarity Layer tiers so this demo speaks the same
@@ -82,6 +82,7 @@ export interface EmployeeDetail extends EmployeeDecision {
   rawStatus: string;
   hrisStartDate: string;
   atsCandidateId: string | null;
+  atsStartDate: string | null;
   skills: EmployeeSkillDetail[];
 }
 
@@ -101,11 +102,14 @@ export function buildEmployeeDetail(
   id: string,
   hris: HrisEmployeeRow[],
   master: EmployeeMasterRow[],
-  skillsResolved: SkillResolvedRow[]
+  skillsResolved: SkillResolvedRow[],
+  ats: AtsCandidateRow[] = []
 ): EmployeeDetail | null {
   const masterRow = master.find((r) => r.unified_id === id);
   const hrisRow = hris.find((r) => r.employee_id === id);
   if (!masterRow || !hrisRow) return null;
+
+  const atsRow = ats.find((r) => r.candidate_id === masterRow.ats_candidate_id);
 
   const [decision] = buildEmployeeDecisions([masterRow], skillsResolved);
   const skills: EmployeeSkillDetail[] = skillsResolved
@@ -127,6 +131,7 @@ export function buildEmployeeDetail(
     rawStatus: hrisRow.employee_status,
     hrisStartDate: hrisRow.start_date,
     atsCandidateId: masterRow.ats_candidate_id || null,
+    atsStartDate: atsRow?.offer_start_date || null,
     skills,
   };
 }
