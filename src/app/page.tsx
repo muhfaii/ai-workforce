@@ -5,6 +5,12 @@ import { chooseHr, chooseBranchManager } from "./actions/persona";
 
 export const metadata: Metadata = { title: "Choose a persona" };
 
+// Reads from the database, so it must render per-request, not at build
+// time — without this, `next build` tries to statically prerender this
+// page and crashes on any deploy where the DB isn't reachable at build
+// time (e.g. a /demo-only deploy with no DATABASE_URL configured at all).
+export const dynamic = "force-dynamic";
+
 export default async function PersonaPickerPage() {
   const branches = await prisma.branch.findMany({
     orderBy: { name: "asc" },
