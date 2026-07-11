@@ -1,0 +1,519 @@
+employee_id,skill,status,confidence,confidence_band
+EMP-0002,Documentation Review,Verified,1.0,High
+EMP-0002,Regulatory Compliance,Verified,1.0,High
+EMP-0003,Inventory Management,Verified,1.0,High
+EMP-0003,Drug Interaction Review,Verified,1.0,High
+EMP-0005,Inventory Management,Verified,1.0,High
+EMP-0006,Negotiation,Verified,1.0,High
+EMP-0006,Cold Calling,Verified,1.0,High
+EMP-0007,Inventory Management,Verified,1.0,High
+EMP-0008,Network Troubleshooting,Verified,1.0,High
+EMP-0008,Hardware Repair,Verified,1.0,High
+EMP-0009,Pharmaceutical Compliance,Verified,1.0,High
+EMP-0010,Scheduling,Verified,1.0,High
+EMP-0011,Helpdesk Ticketing,Verified,1.0,High
+EMP-0011,Hardware Repair,Verified,1.0,High
+EMP-0011,Network Troubleshooting,Verified,1.0,High
+EMP-0012,Route Planning,Verified,1.0,High
+EMP-0012,Vehicle Maintenance,Verified,1.0,High
+EMP-0013,Financial Reporting,Verified,1.0,High
+EMP-0013,Reconciliation,Verified,1.0,High
+EMP-0013,Excel Advanced,Verified,1.0,High
+EMP-0018,Regulatory Compliance,Verified,1.0,High
+EMP-0018,Documentation Review,Verified,1.0,High
+EMP-0021,Recruitment,Verified,1.0,High
+EMP-0021,HRIS Administration,Verified,1.0,High
+EMP-0021,Employee Relations,Verified,1.0,High
+EMP-0022,Network Troubleshooting,Verified,1.0,High
+EMP-0022,Hardware Repair,Verified,1.0,High
+EMP-0022,Helpdesk Ticketing,Verified,1.0,High
+EMP-0024,Team Leadership,Verified,1.0,High
+EMP-0025,Stock Reconciliation,Verified,1.0,High
+EMP-0025,Forklift Operation,Verified,1.0,High
+EMP-0026,Complaint Handling,Verified,1.0,High
+EMP-0028,Inventory Management,Verified,1.0,High
+EMP-0028,Drug Interaction Review,Verified,1.0,High
+EMP-0028,Pharmaceutical Compliance,Verified,1.0,High
+EMP-0029,Regulatory Compliance,Verified,1.0,High
+EMP-0029,QC Auditing,Verified,1.0,High
+EMP-0029,Documentation Review,Verified,1.0,High
+EMP-0033,P&L Management,Verified,1.0,High
+EMP-0033,Team Leadership,Verified,1.0,High
+EMP-0033,Vendor Negotiation,Verified,1.0,High
+EMP-0033,Territory Planning,Verified,1.0,High
+EMP-0034,Inventory Management,Verified,1.0,High
+EMP-0034,Drug Interaction Review,Verified,1.0,High
+EMP-0035,Negotiation,Verified,1.0,High
+EMP-0035,Cold Calling,Verified,1.0,High
+EMP-0036,Financial Reporting,Verified,1.0,High
+EMP-0039,Employee Relations,Verified,1.0,High
+EMP-0039,HRIS Administration,Verified,1.0,High
+EMP-0039,Recruitment,Verified,1.0,High
+EMP-0040,HRIS Administration,Verified,1.0,High
+EMP-0040,Recruitment,Verified,1.0,High
+EMP-0041,Vendor Negotiation,Verified,1.0,High
+EMP-0041,P&L Management,Verified,1.0,High
+EMP-0041,Team Leadership,Verified,1.0,High
+EMP-0041,Territory Planning,Verified,1.0,High
+EMP-0042,Documentation Review,Verified,1.0,High
+EMP-0045,Pharmaceutical Compliance,Verified,1.0,High
+EMP-0045,Drug Interaction Review,Verified,1.0,High
+EMP-0045,Inventory Management,Verified,1.0,High
+EMP-0053,P&L Management,Verified,1.0,High
+EMP-0053,Vendor Negotiation,Verified,1.0,High
+EMP-0053,Territory Planning,Verified,1.0,High
+EMP-0053,Team Leadership,Verified,1.0,High
+EMP-0055,Defensive Driving,Verified,1.0,High
+EMP-0055,Route Planning,Verified,1.0,High
+EMP-0057,Inventory Management,Verified,1.0,High
+EMP-0057,Demand Forecasting,Verified,1.0,High
+EMP-0057,Excel Advanced,Verified,1.0,High
+EMP-0061,Excel Advanced,Verified,1.0,High
+EMP-0064,CRM Software,Verified,1.0,High
+EMP-0064,Conflict Resolution,Verified,1.0,High
+EMP-0065,Tax Compliance,Verified,1.0,High
+EMP-0065,Financial Reporting,Verified,1.0,High
+EMP-0067,Hardware Repair,Verified,1.0,High
+EMP-0067,Helpdesk Ticketing,Verified,1.0,High
+EMP-0068,Documentation Review,Verified,1.0,High
+EMP-0068,QC Auditing,Verified,1.0,High
+EMP-0070,Defensive Driving,Verified,1.0,High
+EMP-0074,Regulatory Compliance,Verified,1.0,High
+EMP-0074,QC Auditing,Verified,1.0,High
+EMP-0074,Documentation Review,Verified,1.0,High
+EMP-0076,Recruitment,Verified,1.0,High
+EMP-0076,Employee Relations,Verified,1.0,High
+EMP-0077,Complaint Handling,Verified,1.0,High
+EMP-0078,CRM Software,Verified,1.0,High
+EMP-0078,Conflict Resolution,Verified,1.0,High
+EMP-0078,Complaint Handling,Verified,1.0,High
+EMP-0079,Drug Interaction Review,Verified,1.0,High
+EMP-0080,CRM Software,Verified,1.0,High
+EMP-0080,Territory Planning,Verified,1.0,High
+EMP-0080,Negotiation,Verified,1.0,High
+EMP-0083,Drug Interaction Review,Verified,1.0,High
+EMP-0083,Inventory Management,Verified,1.0,High
+EMP-0083,Pharmaceutical Compliance,Verified,1.0,High
+EMP-0085,Inventory Management,Verified,1.0,High
+EMP-0085,Pharmaceutical Compliance,Verified,1.0,High
+EMP-0085,Drug Interaction Review,Verified,1.0,High
+EMP-0087,Documentation Review,Verified,1.0,High
+EMP-0089,Complaint Handling,Verified,1.0,High
+EMP-0089,CRM Software,Verified,1.0,High
+EMP-0089,Conflict Resolution,Verified,1.0,High
+EMP-0093,Documentation Review,Verified,1.0,High
+EMP-0093,QC Auditing,Verified,1.0,High
+EMP-0093,Regulatory Compliance,Verified,1.0,High
+EMP-0095,Stock Reconciliation,Verified,1.0,High
+EMP-0095,Inventory Management,Verified,1.0,High
+EMP-0095,Forklift Operation,Verified,1.0,High
+EMP-0096,Drug Interaction Review,Verified,1.0,High
+EMP-0096,Pharmaceutical Compliance,Verified,1.0,High
+EMP-0097,Route Planning,Verified,1.0,High
+EMP-0097,Defensive Driving,Verified,1.0,High
+EMP-0097,Vehicle Maintenance,Verified,1.0,High
+EMP-0098,Vendor Negotiation,Verified,1.0,High
+EMP-0098,Team Leadership,Verified,1.0,High
+EMP-0100,Forklift Operation,Verified,1.0,High
+EMP-0100,Inventory Management,Verified,1.0,High
+EMP-0102,Defensive Driving,Verified,1.0,High
+EMP-0104,CRM Software,Verified,1.0,High
+EMP-0104,Cold Calling,Verified,1.0,High
+EMP-0107,Documentation Review,Verified,1.0,High
+EMP-0107,QC Auditing,Verified,1.0,High
+EMP-0108,HRIS Administration,Verified,1.0,High
+EMP-0108,Recruitment,Verified,1.0,High
+EMP-0109,Defensive Driving,Verified,1.0,High
+EMP-0114,Vehicle Maintenance,Verified,1.0,High
+EMP-0115,Inventory Management,Verified,1.0,High
+EMP-0115,Forklift Operation,Verified,1.0,High
+EMP-0115,Stock Reconciliation,Verified,1.0,High
+EMP-0116,Stock Reconciliation,Verified,1.0,High
+EMP-0116,Forklift Operation,Verified,1.0,High
+EMP-0117,Employee Relations,Verified,1.0,High
+EMP-0117,HRIS Administration,Verified,1.0,High
+EMP-0121,Employee Relations,Verified,1.0,High
+EMP-0122,Inventory Management,Verified,1.0,High
+EMP-0122,Demand Forecasting,Verified,1.0,High
+EMP-0122,Excel Advanced,Verified,1.0,High
+EMP-0126,CRM Software,Verified,1.0,High
+EMP-0126,Complaint Handling,Verified,1.0,High
+EMP-0126,Conflict Resolution,Verified,1.0,High
+EMP-0129,Inventory Management,Verified,1.0,High
+EMP-0129,Pharmaceutical Compliance,Verified,1.0,High
+EMP-0129,Drug Interaction Review,Verified,1.0,High
+EMP-0132,Reconciliation,Verified,1.0,High
+EMP-0133,CRM Software,Verified,1.0,High
+EMP-0134,Regulatory Compliance,Verified,1.0,High
+EMP-0134,Documentation Review,Verified,1.0,High
+EMP-0135,Territory Planning,Verified,1.0,High
+EMP-0135,Negotiation,Verified,1.0,High
+EMP-0135,Cold Calling,Verified,1.0,High
+EMP-0135,CRM Software,Verified,1.0,High
+EMP-0140,Hardware Repair,Verified,1.0,High
+EMP-0140,Helpdesk Ticketing,Verified,1.0,High
+EMP-0140,Network Troubleshooting,Verified,1.0,High
+EMP-0142,Inventory Management,Verified,1.0,High
+EMP-0142,Demand Forecasting,Verified,1.0,High
+EMP-0143,Territory Planning,Verified,1.0,High
+EMP-0143,Negotiation,Verified,1.0,High
+EMP-0144,Territory Planning,Verified,1.0,High
+EMP-0144,P&L Management,Verified,1.0,High
+EMP-0146,HRIS Administration,Verified,1.0,High
+EMP-0147,QC Auditing,Verified,1.0,High
+EMP-0148,Documentation Review,Verified,1.0,High
+EMP-0148,Regulatory Compliance,Verified,1.0,High
+EMP-0149,CRM Software,Verified,1.0,High
+EMP-0149,Negotiation,Verified,1.0,High
+EMP-0152,Hardware Repair,Verified,1.0,High
+EMP-0152,Helpdesk Ticketing,Verified,1.0,High
+EMP-0153,Scheduling,Verified,1.0,High
+EMP-0153,Document Management,Verified,1.0,High
+EMP-0153,Data Entry,Verified,1.0,High
+EMP-0154,Territory Planning,Verified,1.0,High
+EMP-0156,Recruitment,Verified,1.0,High
+EMP-0159,Drug Interaction Review,Verified,1.0,High
+EMP-0159,Pharmaceutical Compliance,Verified,1.0,High
+EMP-0160,Defensive Driving,Verified,1.0,High
+EMP-0160,Vehicle Maintenance,Verified,1.0,High
+EMP-0160,Route Planning,Verified,1.0,High
+EMP-0161,Territory Planning,Verified,1.0,High
+EMP-0162,Data Entry,Verified,1.0,High
+EMP-0162,Scheduling,Verified,1.0,High
+EMP-0162,Document Management,Verified,1.0,High
+EMP-0163,Vendor Negotiation,Verified,1.0,High
+EMP-0164,Document Management,Verified,1.0,High
+EMP-0164,Data Entry,Verified,1.0,High
+EMP-0165,CRM Software,Verified,1.0,High
+EMP-0168,Employee Relations,Verified,1.0,High
+EMP-0169,Financial Reporting,Verified,1.0,High
+EMP-0170,P&L Management,Verified,1.0,High
+EMP-0170,Vendor Negotiation,Verified,1.0,High
+EMP-0170,Territory Planning,Verified,1.0,High
+EMP-0170,Team Leadership,Verified,1.0,High
+EMP-0172,Excel Advanced,Verified,1.0,High
+EMP-0172,Reconciliation,Verified,1.0,High
+EMP-0174,Negotiation,Verified,1.0,High
+EMP-0174,Cold Calling,Verified,1.0,High
+EMP-0174,CRM Software,Verified,1.0,High
+EMP-0176,Document Management,Verified,1.0,High
+EMP-0176,Scheduling,Verified,1.0,High
+EMP-0176,Data Entry,Verified,1.0,High
+EMP-0178,Vendor Negotiation,Verified,1.0,High
+EMP-0178,Territory Planning,Verified,1.0,High
+EMP-0179,CRM Software,Verified,1.0,High
+EMP-0181,Financial Reporting,Verified,1.0,High
+EMP-0181,Tax Compliance,Verified,1.0,High
+EMP-0181,Excel Advanced,Verified,1.0,High
+EMP-0181,Reconciliation,Verified,1.0,High
+EMP-0182,Recruitment,Verified,1.0,High
+EMP-0182,Employee Relations,Verified,1.0,High
+EMP-0184,Regulatory Compliance,Verified,1.0,High
+EMP-0185,Excel Advanced,Verified,1.0,High
+EMP-0186,Excel Advanced,Verified,1.0,High
+EMP-0186,Financial Reporting,Verified,1.0,High
+EMP-0187,Inventory Management,Verified,1.0,High
+EMP-0187,Demand Forecasting,Verified,1.0,High
+EMP-0187,Excel Advanced,Verified,1.0,High
+EMP-0188,Scheduling,Verified,1.0,High
+EMP-0188,Document Management,Verified,1.0,High
+EMP-0188,Data Entry,Verified,1.0,High
+EMP-0189,Recruitment,Verified,1.0,High
+EMP-0192,Vendor Negotiation,Verified,1.0,High
+EMP-0192,Team Leadership,Verified,1.0,High
+EMP-0192,P&L Management,Verified,1.0,High
+EMP-0195,Employee Relations,Verified,1.0,High
+EMP-0195,HRIS Administration,Verified,1.0,High
+EMP-0195,Recruitment,Verified,1.0,High
+EMP-0196,Complaint Handling,Verified,1.0,High
+EMP-0197,HRIS Administration,Verified,1.0,High
+EMP-0197,Employee Relations,Verified,1.0,High
+EMP-0197,Recruitment,Verified,1.0,High
+EMP-0198,Excel Advanced,Verified,1.0,High
+EMP-0200,Recruitment,Verified,1.0,High
+EMP-0200,Employee Relations,Verified,1.0,High
+EMP-0200,HRIS Administration,Verified,1.0,High
+EMP-0001,Employee Relations,Inferred,0.77,High
+EMP-0001,HRIS Administration,Inferred,0.9,High
+EMP-0001,Recruitment,Inferred,0.95,High
+EMP-0004,Employee Relations,Inferred,0.69,Medium
+EMP-0004,HRIS Administration,Inferred,0.63,Medium
+EMP-0004,Recruitment,Inferred,0.76,High
+EMP-0014,Drug Interaction Review,Inferred,0.95,High
+EMP-0014,Inventory Management,Inferred,0.74,Medium
+EMP-0014,Pharmaceutical Compliance,Inferred,0.94,High
+EMP-0015,Forklift Operation,Inferred,0.9,High
+EMP-0015,Inventory Management,Inferred,0.93,High
+EMP-0015,Stock Reconciliation,Inferred,0.73,Medium
+EMP-0016,Forklift Operation,Inferred,0.91,High
+EMP-0016,Inventory Management,Inferred,0.74,Medium
+EMP-0016,Stock Reconciliation,Inferred,0.94,High
+EMP-0017,Hardware Repair,Inferred,0.95,High
+EMP-0017,Helpdesk Ticketing,Inferred,0.95,High
+EMP-0017,Network Troubleshooting,Inferred,0.95,High
+EMP-0019,Forklift Operation,Inferred,0.9,High
+EMP-0019,Inventory Management,Inferred,0.73,Medium
+EMP-0019,Stock Reconciliation,Inferred,0.73,Medium
+EMP-0020,Forklift Operation,Inferred,0.92,High
+EMP-0020,Inventory Management,Inferred,0.75,High
+EMP-0020,Stock Reconciliation,Inferred,0.75,High
+EMP-0023,CRM Software,Inferred,0.7,Medium
+EMP-0023,Cold Calling,Inferred,0.6,Medium
+EMP-0023,Negotiation,Inferred,0.8,High
+EMP-0023,Territory Planning,Inferred,0.5,Low
+EMP-0027,Defensive Driving,Inferred,0.82,High
+EMP-0027,Route Planning,Inferred,0.77,High
+EMP-0027,Vehicle Maintenance,Inferred,0.57,Medium
+EMP-0030,Hardware Repair,Inferred,0.95,High
+EMP-0030,Helpdesk Ticketing,Inferred,0.93,High
+EMP-0030,Network Troubleshooting,Inferred,0.95,High
+EMP-0031,Demand Forecasting,Inferred,0.76,High
+EMP-0031,Excel Advanced,Inferred,0.93,High
+EMP-0031,Inventory Management,Inferred,0.76,High
+EMP-0032,Defensive Driving,Inferred,0.95,High
+EMP-0032,Route Planning,Inferred,0.77,High
+EMP-0032,Vehicle Maintenance,Inferred,0.57,Medium
+EMP-0037,Forklift Operation,Inferred,0.86,High
+EMP-0037,Inventory Management,Inferred,0.69,Medium
+EMP-0037,Stock Reconciliation,Inferred,0.69,Medium
+EMP-0038,Documentation Review,Inferred,0.95,High
+EMP-0038,QC Auditing,Inferred,0.76,High
+EMP-0038,Regulatory Compliance,Inferred,0.72,Medium
+EMP-0043,P&L Management,Inferred,0.8,High
+EMP-0043,Team Leadership,Inferred,0.69,Medium
+EMP-0043,Territory Planning,Inferred,0.69,Medium
+EMP-0043,Vendor Negotiation,Inferred,0.78,High
+EMP-0044,Hardware Repair,Inferred,0.95,High
+EMP-0044,Helpdesk Ticketing,Inferred,0.95,High
+EMP-0044,Network Troubleshooting,Inferred,0.74,Medium
+EMP-0046,CRM Software,Inferred,0.95,High
+EMP-0046,Complaint Handling,Inferred,0.95,High
+EMP-0046,Conflict Resolution,Inferred,0.54,Medium
+EMP-0047,Forklift Operation,Inferred,0.95,High
+EMP-0047,Inventory Management,Inferred,0.77,High
+EMP-0047,Stock Reconciliation,Inferred,0.77,High
+EMP-0048,Employee Relations,Inferred,0.77,High
+EMP-0048,HRIS Administration,Inferred,0.7,Medium
+EMP-0048,Recruitment,Inferred,0.95,High
+EMP-0049,Data Entry,Inferred,0.88,High
+EMP-0049,Document Management,Inferred,0.95,High
+EMP-0049,Scheduling,Inferred,0.88,High
+EMP-0050,Demand Forecasting,Inferred,0.89,High
+EMP-0050,Excel Advanced,Inferred,0.95,High
+EMP-0050,Inventory Management,Inferred,0.69,Medium
+EMP-0051,CRM Software,Inferred,0.7,Medium
+EMP-0051,Cold Calling,Inferred,0.6,Medium
+EMP-0051,Negotiation,Inferred,0.8,High
+EMP-0051,Territory Planning,Inferred,0.5,Medium
+EMP-0052,Employee Relations,Inferred,0.7,Medium
+EMP-0052,HRIS Administration,Inferred,0.83,High
+EMP-0052,Recruitment,Inferred,0.76,High
+EMP-0054,Forklift Operation,Inferred,0.89,High
+EMP-0054,Inventory Management,Inferred,0.72,Medium
+EMP-0054,Stock Reconciliation,Inferred,0.72,Medium
+EMP-0056,Documentation Review,Inferred,0.94,High
+EMP-0056,QC Auditing,Inferred,0.55,Medium
+EMP-0056,Regulatory Compliance,Inferred,0.71,Medium
+EMP-0058,Demand Forecasting,Inferred,0.77,High
+EMP-0058,Excel Advanced,Inferred,0.93,High
+EMP-0058,Inventory Management,Inferred,0.77,High
+EMP-0059,Employee Relations,Inferred,0.7,Medium
+EMP-0059,HRIS Administration,Inferred,0.64,Medium
+EMP-0059,Recruitment,Inferred,0.77,High
+EMP-0060,Hardware Repair,Inferred,0.95,High
+EMP-0060,Helpdesk Ticketing,Inferred,0.95,High
+EMP-0060,Network Troubleshooting,Inferred,0.95,High
+EMP-0062,Demand Forecasting,Inferred,0.9,High
+EMP-0062,Excel Advanced,Inferred,0.95,High
+EMP-0062,Inventory Management,Inferred,0.7,Medium
+EMP-0063,CRM Software,Inferred,0.68,Medium
+EMP-0063,Cold Calling,Inferred,0.78,High
+EMP-0063,Negotiation,Inferred,0.95,High
+EMP-0063,Territory Planning,Inferred,0.48,Low
+EMP-0066,Drug Interaction Review,Inferred,0.95,High
+EMP-0066,Inventory Management,Inferred,0.76,High
+EMP-0066,Pharmaceutical Compliance,Inferred,0.95,High
+EMP-0069,Demand Forecasting,Inferred,0.77,High
+EMP-0069,Excel Advanced,Inferred,0.93,High
+EMP-0069,Inventory Management,Inferred,0.77,High
+EMP-0071,Demand Forecasting,Inferred,0.95,High
+EMP-0071,Excel Advanced,Inferred,0.95,High
+EMP-0071,Inventory Management,Inferred,0.76,High
+EMP-0072,Demand Forecasting,Inferred,0.92,High
+EMP-0072,Excel Advanced,Inferred,0.89,High
+EMP-0072,Inventory Management,Inferred,0.72,Medium
+EMP-0073,Drug Interaction Review,Inferred,0.95,High
+EMP-0073,Inventory Management,Inferred,0.7,Medium
+EMP-0073,Pharmaceutical Compliance,Inferred,0.7,Medium
+EMP-0075,Documentation Review,Inferred,0.91,High
+EMP-0075,QC Auditing,Inferred,0.52,Medium
+EMP-0075,Regulatory Compliance,Inferred,0.68,Medium
+EMP-0081,Drug Interaction Review,Inferred,0.93,High
+EMP-0081,Inventory Management,Inferred,0.77,High
+EMP-0081,Pharmaceutical Compliance,Inferred,0.77,High
+EMP-0082,CRM Software,Inferred,0.7,Medium
+EMP-0082,Cold Calling,Inferred,0.8,High
+EMP-0082,Negotiation,Inferred,0.95,High
+EMP-0082,Territory Planning,Inferred,0.5,Medium
+EMP-0084,Excel Advanced,Inferred,0.59,Medium
+EMP-0084,Financial Reporting,Inferred,0.7,Medium
+EMP-0084,Reconciliation,Inferred,0.48,Low
+EMP-0084,Tax Compliance,Inferred,0.26,Low
+EMP-0086,Drug Interaction Review,Inferred,0.93,High
+EMP-0086,Inventory Management,Inferred,0.77,High
+EMP-0086,Pharmaceutical Compliance,Inferred,0.95,High
+EMP-0088,Hardware Repair,Inferred,0.95,High
+EMP-0088,Helpdesk Ticketing,Inferred,0.93,High
+EMP-0088,Network Troubleshooting,Inferred,0.76,High
+EMP-0090,Drug Interaction Review,Inferred,0.95,High
+EMP-0090,Inventory Management,Inferred,0.77,High
+EMP-0090,Pharmaceutical Compliance,Inferred,0.95,High
+EMP-0091,Employee Relations,Inferred,0.74,Medium
+EMP-0091,HRIS Administration,Inferred,0.87,High
+EMP-0091,Recruitment,Inferred,0.95,High
+EMP-0092,Data Entry,Inferred,0.88,High
+EMP-0092,Document Management,Inferred,0.88,High
+EMP-0092,Scheduling,Inferred,0.88,High
+EMP-0094,CRM Software,Inferred,0.87,High
+EMP-0094,Cold Calling,Inferred,0.77,High
+EMP-0094,Negotiation,Inferred,0.95,High
+EMP-0094,Territory Planning,Inferred,0.47,Low
+EMP-0099,Forklift Operation,Inferred,0.95,High
+EMP-0099,Inventory Management,Inferred,0.69,Medium
+EMP-0099,Stock Reconciliation,Inferred,0.89,High
+EMP-0101,CRM Software,Inferred,0.9,High
+EMP-0101,Cold Calling,Inferred,0.8,High
+EMP-0101,Negotiation,Inferred,0.95,High
+EMP-0101,Territory Planning,Inferred,0.5,Low
+EMP-0103,CRM Software,Inferred,0.93,High
+EMP-0103,Complaint Handling,Inferred,0.93,High
+EMP-0103,Conflict Resolution,Inferred,0.5,Medium
+EMP-0105,CRM Software,Inferred,0.69,Medium
+EMP-0105,Cold Calling,Inferred,0.59,Medium
+EMP-0105,Negotiation,Inferred,0.79,High
+EMP-0105,Territory Planning,Inferred,0.49,Low
+EMP-0106,CRM Software,Inferred,0.72,Medium
+EMP-0106,Complaint Handling,Inferred,0.92,High
+EMP-0106,Conflict Resolution,Inferred,0.5,Medium
+EMP-0110,Drug Interaction Review,Inferred,0.86,High
+EMP-0110,Inventory Management,Inferred,0.7,Medium
+EMP-0110,Pharmaceutical Compliance,Inferred,0.9,High
+EMP-0111,CRM Software,Inferred,0.88,High
+EMP-0111,Cold Calling,Inferred,0.78,High
+EMP-0111,Negotiation,Inferred,0.78,High
+EMP-0111,Territory Planning,Inferred,0.48,Low
+EMP-0112,CRM Software,Inferred,0.84,High
+EMP-0112,Cold Calling,Inferred,0.74,Medium
+EMP-0112,Negotiation,Inferred,0.94,High
+EMP-0112,Territory Planning,Inferred,0.44,Low
+EMP-0113,Demand Forecasting,Inferred,0.9,High
+EMP-0113,Excel Advanced,Inferred,0.95,High
+EMP-0113,Inventory Management,Inferred,0.7,Medium
+EMP-0118,Data Entry,Inferred,0.86,High
+EMP-0118,Document Management,Inferred,0.95,High
+EMP-0118,Scheduling,Inferred,0.86,High
+EMP-0119,Drug Interaction Review,Inferred,0.93,High
+EMP-0119,Inventory Management,Inferred,0.77,High
+EMP-0119,Pharmaceutical Compliance,Inferred,0.77,High
+EMP-0120,Hardware Repair,Inferred,0.95,High
+EMP-0120,Helpdesk Ticketing,Inferred,0.95,High
+EMP-0120,Network Troubleshooting,Inferred,0.92,High
+EMP-0123,Drug Interaction Review,Inferred,0.95,High
+EMP-0123,Inventory Management,Inferred,0.75,Medium
+EMP-0123,Pharmaceutical Compliance,Inferred,0.95,High
+EMP-0124,Drug Interaction Review,Inferred,0.89,High
+EMP-0124,Inventory Management,Inferred,0.73,Medium
+EMP-0124,Pharmaceutical Compliance,Inferred,0.73,Medium
+EMP-0125,Defensive Driving,Inferred,0.95,High
+EMP-0125,Route Planning,Inferred,0.78,High
+EMP-0125,Vehicle Maintenance,Inferred,0.58,Medium
+EMP-0127,CRM Software,Inferred,0.62,Medium
+EMP-0127,Cold Calling,Inferred,0.52,Medium
+EMP-0127,Negotiation,Inferred,0.92,High
+EMP-0127,Territory Planning,Inferred,0.42,Low
+EMP-0128,Forklift Operation,Inferred,0.86,High
+EMP-0128,Inventory Management,Inferred,0.7,Medium
+EMP-0128,Stock Reconciliation,Inferred,0.7,Medium
+EMP-0130,Defensive Driving,Inferred,0.82,High
+EMP-0130,Route Planning,Inferred,0.77,High
+EMP-0130,Vehicle Maintenance,Inferred,0.57,Medium
+EMP-0131,Forklift Operation,Inferred,0.95,High
+EMP-0131,Inventory Management,Inferred,0.76,High
+EMP-0131,Stock Reconciliation,Inferred,0.95,High
+EMP-0136,P&L Management,Inferred,0.65,Medium
+EMP-0136,Team Leadership,Inferred,0.74,Medium
+EMP-0136,Territory Planning,Inferred,0.74,Medium
+EMP-0136,Vendor Negotiation,Inferred,0.83,High
+EMP-0137,Defensive Driving,Inferred,0.95,High
+EMP-0137,Route Planning,Inferred,0.8,High
+EMP-0137,Vehicle Maintenance,Inferred,0.6,Medium
+EMP-0138,Forklift Operation,Inferred,0.86,High
+EMP-0138,Inventory Management,Inferred,0.69,Medium
+EMP-0138,Stock Reconciliation,Inferred,0.69,Medium
+EMP-0139,Defensive Driving,Inferred,0.84,High
+EMP-0139,Route Planning,Inferred,0.59,Medium
+EMP-0139,Vehicle Maintenance,Inferred,0.59,Medium
+EMP-0141,Drug Interaction Review,Inferred,0.92,High
+EMP-0141,Inventory Management,Inferred,0.76,High
+EMP-0141,Pharmaceutical Compliance,Inferred,0.76,High
+EMP-0145,Excel Advanced,Inferred,0.86,High
+EMP-0145,Financial Reporting,Inferred,0.95,High
+EMP-0145,Reconciliation,Inferred,0.54,Medium
+EMP-0145,Tax Compliance,Inferred,0.32,Low
+EMP-0150,Documentation Review,Inferred,0.95,High
+EMP-0150,QC Auditing,Inferred,0.56,Medium
+EMP-0150,Regulatory Compliance,Inferred,0.92,High
+EMP-0151,Demand Forecasting,Inferred,0.93,High
+EMP-0151,Excel Advanced,Inferred,0.95,High
+EMP-0151,Inventory Management,Inferred,0.73,Medium
+EMP-0155,Excel Advanced,Inferred,0.85,High
+EMP-0155,Financial Reporting,Inferred,0.95,High
+EMP-0155,Reconciliation,Inferred,0.54,Medium
+EMP-0155,Tax Compliance,Inferred,0.32,Low
+EMP-0157,Demand Forecasting,Inferred,0.73,Medium
+EMP-0157,Excel Advanced,Inferred,0.89,High
+EMP-0157,Inventory Management,Inferred,0.73,Medium
+EMP-0158,Hardware Repair,Inferred,0.95,High
+EMP-0158,Helpdesk Ticketing,Inferred,0.95,High
+EMP-0158,Network Troubleshooting,Inferred,0.95,High
+EMP-0166,CRM Software,Inferred,0.75,Medium
+EMP-0166,Complaint Handling,Inferred,0.95,High
+EMP-0166,Conflict Resolution,Inferred,0.53,Medium
+EMP-0167,Drug Interaction Review,Inferred,0.93,High
+EMP-0167,Inventory Management,Inferred,0.77,High
+EMP-0167,Pharmaceutical Compliance,Inferred,0.77,High
+EMP-0171,Data Entry,Inferred,0.86,High
+EMP-0171,Document Management,Inferred,0.86,High
+EMP-0171,Scheduling,Inferred,0.86,High
+EMP-0173,P&L Management,Inferred,0.64,Medium
+EMP-0173,Team Leadership,Inferred,0.73,Medium
+EMP-0173,Territory Planning,Inferred,0.73,Medium
+EMP-0173,Vendor Negotiation,Inferred,0.82,High
+EMP-0175,Excel Advanced,Inferred,0.64,Medium
+EMP-0175,Financial Reporting,Inferred,0.75,Medium
+EMP-0175,Reconciliation,Inferred,0.52,Medium
+EMP-0175,Tax Compliance,Inferred,0.3,Low
+EMP-0177,Forklift Operation,Inferred,0.95,High
+EMP-0177,Inventory Management,Inferred,0.95,High
+EMP-0177,Stock Reconciliation,Inferred,0.95,High
+EMP-0180,Employee Relations,Inferred,0.77,High
+EMP-0180,HRIS Administration,Inferred,0.7,Medium
+EMP-0180,Recruitment,Inferred,0.83,High
+EMP-0183,Hardware Repair,Inferred,0.95,High
+EMP-0183,Helpdesk Ticketing,Inferred,0.93,High
+EMP-0183,Network Troubleshooting,Inferred,0.77,High
+EMP-0190,Hardware Repair,Inferred,0.95,High
+EMP-0190,Helpdesk Ticketing,Inferred,0.92,High
+EMP-0190,Network Troubleshooting,Inferred,0.75,Medium
+EMP-0191,Data Entry,Inferred,0.93,High
+EMP-0191,Document Management,Inferred,0.95,High
+EMP-0191,Scheduling,Inferred,0.93,High
+EMP-0193,Data Entry,Inferred,0.91,High
+EMP-0193,Document Management,Inferred,0.91,High
+EMP-0193,Scheduling,Inferred,0.91,High
+EMP-0194,CRM Software,Inferred,0.92,High
+EMP-0194,Complaint Handling,Inferred,0.92,High
+EMP-0194,Conflict Resolution,Inferred,0.5,Low
+EMP-0199,Forklift Operation,Inferred,0.93,High
+EMP-0199,Inventory Management,Inferred,0.76,High
+EMP-0199,Stock Reconciliation,Inferred,0.95,High

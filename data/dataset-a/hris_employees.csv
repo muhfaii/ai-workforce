@@ -1,0 +1,201 @@
+employee_id,full_name,job_title,branch,start_date,employee_status,manager_id
+EMP-0001,"Balidin Dongoran, S.T.",Staff HR,Jakarta Selatan,2019-04-21,On Leave,EMP-0197
+EMP-0002,Darmana Mandala,QC Staff,Medan,2021-09-30,Active,EMP-0038
+EMP-0003,"Ciaobella Wastuti, M.Pd",Pharmacist,Surabaya,2020-02-24,Active,EMP-0200
+EMP-0004,Lantar Anggraini,Staff HR,Malang,2025-02-11,Active,EMP-0143
+EMP-0005,Among Iswahyudi,Warehouse Staff,Yogyakarta,2023-09-25,Active,EMP-0144
+EMP-0006,Daruna Mayasari,Tenaga Penjual,Jakarta Pusat,2020-01-19,Active,EMP-0141
+EMP-0007,Cut Putri Napitupulu,Apoteker,Bandung,2024-08-31,Active,EMP-0064
+EMP-0008,"Sadina Palastri, S.Farm",Technical Support,Jakarta Pusat,2025-04-17,Active,EMP-0071
+EMP-0009,Ikin Rahmawati,Sr. Pharmacist,Malang,2025-02-10,Active,EMP-0021
+EMP-0010,Yessi Ardianto,Staff Admin,Bandung,2024-01-14,Active,EMP-0107
+EMP-0011,"KH. Capa Anggraini, S.Psi",IT Officer,Medan,2019-01-27,Active,EMP-0198
+EMP-0012,Eva Pratama,Delivery Driver,Malang,2023-09-28,Active,EMP-0002
+EMP-0013,"Tgk. Baktiono Iswahyudi, S.Sos",Finance Staff,Medan,2020-09-28,Active,EMP-0108
+EMP-0014,Gatot Situmorang,Apoteker,Pekanbaru,2022-10-10,Active,EMP-0100
+EMP-0015,Tgk. Yani Gunawan,Warehouse Operator,Jakarta Selatan,2023-04-06,Active,EMP-0033
+EMP-0016,"Michelle Nasyiah, S.IP",Logistics Staff,,2022-11-18,Active,EMP-0007
+EMP-0017,Cindy Puspasari,IT Staff,Medan,2019-06-27,Active,EMP-0084
+EMP-0018,Yance Utami,QC Officer,Palembang,2025-01-05,Active,EMP-0108
+EMP-0019,dr. Ratih Nababan,Warehouse Staff,Batam,2023-03-31,Active,EMP-0090
+EMP-0020,"Betania Gunawan, S.H.",Warehouse Staff,Denpasar,2022-04-15,Active,EMP-0064
+EMP-0021,"T. Bahuwirya Pradipta, S.IP",HR Officer,Yogyakarta,2023-01-21,Active,EMP-0030
+EMP-0022,Indah Hasanah,IT Staff,Bandung,2019-10-12,Active,EMP-0156
+EMP-0023,"Rafid Utama, S.E.",Sales Rep,Balikpapan,2021-07-16,Active,EMP-0149
+EMP-0024,Kamila Pranowo,Store Manager,Jakarta Selatan,2021-08-11,Active,EMP-0184
+EMP-0025,"Emas Zulaika, S.Pt",Logistics Staff,Makassar,2022-02-12,Active,EMP-0198
+EMP-0026,Hj. Ella Nasyidah,Customer Service,Balikpapan,2023-02-03,Active,
+EMP-0027,"Hesti Marpaung, M.M.",Supir Pengiriman,Semarang,2022-12-26,Active,
+EMP-0028,Humaira Uyainah,Staff Apoteker,Balikpapan,2021-12-29,Active,EMP-0118
+EMP-0029,"Puti Prasetya, S.Psi",Staff QC,Batam,2019-10-20,Active,EMP-0158
+EMP-0030,"Cut Ghaliyati Firmansyah, S.Psi",IT Officer,Balikpapan,2020-12-01,Active,EMP-0083
+EMP-0031,Hasna Haryanto,Inventory Analyst,Malang,2021-09-29,Active,EMP-0146
+EMP-0032,Vino Purnawati,Courier,Palembang,2023-04-04,Active,EMP-0125
+EMP-0033,"Iriana Prabowo, M.Kom.",BM,Batam,2025-03-31,Active,EMP-0071
+EMP-0034,Syahrini Haryanti,Apoteker,Balikpapan,2022-08-21,Active,EMP-0195
+EMP-0035,Eman Mandala,Tenaga Penjual,Bandung,2019-05-12,Active,EMP-0024
+EMP-0036,Panca Purwanti,Accounting Officer,Makassar,2022-01-01,Active,EMP-0122
+EMP-0037,T. Pangeran Padmasari,Warehouse Associate,Bandung,2025-05-12,Active,EMP-0180
+EMP-0038,Restu Wacana,QC Officer,Semarang,2021-05-20,Active,EMP-0031
+EMP-0039,Gawati Mandala,Staff HR,Palembang,2023-06-09,Active,EMP-0151
+EMP-0040,drg. Bakijan Hardiansyah,Human Resources Officer,Palembang,2020-08-08,Active,EMP-0093
+EMP-0041,"Puti Eva Utami, S.E.",Branch Manager,Surabaya,2021-09-29,Active,
+EMP-0042,"Ir. Indra Riyanti, S.Pt",QC Staff,Denpasar,2025-01-16,Active,EMP-0004
+EMP-0043,Kezia Riyanti,Branch Head,Malang,2023-10-21,Active,EMP-0065
+EMP-0044,Paris Ramadan,IT Officer,Makassar,2023-01-22,On Leave,EMP-0162
+EMP-0045,Dt. Maman Latupono,Apoteker,Surabaya,2024-09-18,Active,EMP-0064
+EMP-0046,"Timbul Nasyiah, S.T.",Staff Layanan Pelanggan,Jakarta Selatan,2019-07-12,Active,EMP-0134
+EMP-0047,"Ir. Ganep Kusumo, S.Pd",Staff Gudang,Surabaya,2020-10-17,Active,EMP-0146
+EMP-0048,Endah Hasanah,HR Officer,Makassar,2019-09-03,Active,EMP-0170
+EMP-0049,Xanana Saptono,Staff Admin,Makassar,2024-04-01,Active,EMP-0177
+EMP-0050,KH. Cemani Mayasari,Inventory Control,Medan,2025-02-28,Active,EMP-0117
+EMP-0051,Tedi Utami,Sales Associate,Balikpapan,2020-04-14,Active,EMP-0051
+EMP-0052,Zaenab Uyainah,Staff HR,Batam,2025-01-02,Active,EMP-0019
+EMP-0053,Drs. Dalimin Mangunsong,Store Manager,Pekanbaru,2022-10-25,Active,EMP-0032
+EMP-0054,Vanesa Marpaung,Warehouse Associate,Medan,2023-11-16,Active,EMP-0127
+EMP-0055,KH. Virman Nuraini,Driver Distribusi,Palembang,2018-12-29,Active,EMP-0065
+EMP-0056,Liman Sinaga,Quality Control,Batam,2021-12-14,Active,EMP-0011
+EMP-0057,Anita Kusumo,Staff Inventori,Pekanbaru,2021-01-01,Active,EMP-0047
+EMP-0058,Yance Samosir,Stock Analyst,Batam,2020-03-11,Active,EMP-0090
+EMP-0059,Asmianto Permadi,Human Resources Officer,Medan,2024-09-10,Active,EMP-0178
+EMP-0060,Puti Chelsea Laksita,IT Officer,Bandung,2020-09-18,Active,EMP-0081
+EMP-0061,"Puti Vanya Nasyidah, S.E.I",Finance Officer,Pekanbaru,2020-10-23,Active,EMP-0001
+EMP-0062,Maryanto Kusmawati,Stock Analyst,Pekanbaru,2024-12-12,Active,EMP-0194
+EMP-0063,R.M. Eman Nuraini,Tenaga Penjual,Yogyakarta,2022-08-20,Active,EMP-0074
+EMP-0064,"Ir. Lintang Prabowo, M.Pd",Staff Layanan Pelanggan,Jakarta Pusat,2020-04-03,Active,EMP-0062
+EMP-0065,"H. Muhammad Pangestu, S.Pd",Finance Staff,Batam,2022-06-13,Active,EMP-0030
+EMP-0066,Salsabila Yulianti,Pharmacist,Jakarta Pusat,2021-09-13,Active,EMP-0075
+EMP-0067,Maida Maryati,Technical Support,Jakarta Selatan,2019-12-17,Active,EMP-0117
+EMP-0068,Devi Prayoga,Staff QC,Palembang,2019-10-11,Active,EMP-0035
+EMP-0069,Atma Sirait,Inventory Control,Pekanbaru,2020-05-30,Active,EMP-0130
+EMP-0070,Lanjar Puspasari,Delivery Driver,Balikpapan,2024-04-30,Active,EMP-0169
+EMP-0071,Lanjar Prasetya,Staff Inventori,Surabaya,2021-12-21,Active,EMP-0196
+EMP-0072,Bagus Usamah,Stock Analyst,Manado,2023-09-30,Active,EMP-0062
+EMP-0073,Dartono Hidayat,Apoteker,Batam,2025-01-17,Active,EMP-0122
+EMP-0074,Satya Sitompul,Staff QC,Malang,2021-04-03,Active,EMP-0039
+EMP-0075,Kamidin Prakasa,Quality Control,Medan,2023-06-23,Active,EMP-0026
+EMP-0076,Salsabila Laksita,HR Admin,Balikpapan,2023-03-10,Active,
+EMP-0077,Kayun Mustofa,CS Officer,Batam,2024-10-20,Active,EMP-0160
+EMP-0078,"Queen Permata, M.Kom.",Customer Service,Jakarta Selatan,2021-10-12,Active,EMP-0098
+EMP-0079,Purwanto Kusmawati,Staff Apoteker,Jakarta Selatan,2022-10-16,Active,EMP-0176
+EMP-0080,"dr. Dadap Kuswoyo, S.IP",Rep Penjualan,Yogyakarta,2025-03-18,Active,EMP-0163
+EMP-0081,"Irfan Thamrin, S.Farm",Pharmacist,Yogyakarta,2021-06-21,Active,EMP-0012
+EMP-0082,Nadia Habibi,Sales Representative,Jakarta Selatan,2019-08-30,Active,EMP-0136
+EMP-0083,"Martani Yuliarti, S.IP",Apoteker,Jakarta Selatan,2019-05-09,On Leave,EMP-0062
+EMP-0084,Hadi Sirait,Finance Admin,Jakarta Selatan,2024-10-06,Active,EMP-0066
+EMP-0085,"R. Drajat Nababan, S.Kom",Staff Apoteker,Medan,2024-06-11,Active,EMP-0114
+EMP-0086,drg. Cahyono Anggraini,Sr. Pharmacist,Denpasar,2020-06-25,Active,EMP-0078
+EMP-0087,Estiawan Hariyah,Staff QC,Batam,2025-05-27,Active,EMP-0092
+EMP-0088,Taufan Hutagalung,Technical Support,,2021-09-22,Active,EMP-0003
+EMP-0089,Yani Pudjiastuti,Customer Service,Pekanbaru,2023-07-26,Active,EMP-0074
+EMP-0090,Asirwanda Yulianti,Apoteker,Jakarta Selatan,2020-02-02,Active,EMP-0159
+EMP-0091,Dt. Bakiman Prakasa,Staff HR,Makassar,2022-12-22,Active,EMP-0080
+EMP-0092,Hasim Laksita,Admin Staff,Makassar,2024-03-27,Active,EMP-0076
+EMP-0093,Gabriella Wacana,Staff QC,Jakarta Pusat,2020-02-08,Active,EMP-0094
+EMP-0094,Catur Wibowo,Sales Associate,Makassar,2022-10-21,Active,EMP-0124
+EMP-0095,Harsaya Saptono,Warehouse Associate,Bandung,2021-02-23,Active,EMP-0020
+EMP-0096,"KH. Jaeman Suwarno, S.Farm",Apoteker,Denpasar,2024-01-12,Active,EMP-0143
+EMP-0097,"Uchita Puspita, M.Kom.",Courier,,2021-01-21,Active,EMP-0173
+EMP-0098,Dadap Sihombing,BM,Palembang,2021-10-20,Active,EMP-0028
+EMP-0099,Asmianto Prastuti,Staff Gudang,,2025-03-04,Active,EMP-0157
+EMP-0100,"Puput Halim, S.Psi",Warehouse Staff,Jakarta Pusat,2025-01-23,Active,EMP-0167
+EMP-0101,Asirwanda Padmasari,Medical Sales Rep,Jakarta Selatan,2021-08-26,On Leave,EMP-0061
+EMP-0102,Olivia Nuraini,Driver,Makassar,2024-06-12,Active,EMP-0179
+EMP-0103,Asmianto Melani,Staff Layanan Pelanggan,Bandung,2023-07-18,Active,EMP-0168
+EMP-0104,Soleh Nashiruddin,Sales Exec,Surabaya,2023-04-02,Active,EMP-0056
+EMP-0105,Legawa Hidayat,Rep Penjualan,Makassar,2021-12-22,Active,EMP-0140
+EMP-0106,"Setya Prakasa, S.Sos",Customer Care,Medan,2023-09-11,Active,EMP-0117
+EMP-0107,Wardaya Purnawati,Quality Control,Malang,2025-03-26,Active,EMP-0145
+EMP-0108,Labuh Riyanti,Staff HR,Malang,2024-06-16,Active,EMP-0199
+EMP-0109,Lukman Hutapea,Driver Distribusi,,2022-04-30,Active,EMP-0034
+EMP-0110,Sakura Padmasari,Apoteker,Jakarta Pusat,2025-01-29,Active,EMP-0092
+EMP-0111,Drs. Iriana Rajata,Rep Penjualan,Malang,2022-07-08,On Leave,EMP-0190
+EMP-0112,Mulyono Sihotang,Sales Rep,Jakarta Pusat,2024-05-06,Active,EMP-0132
+EMP-0113,Eman Widodo,Stock Analyst,Batam,2024-12-15,Active,
+EMP-0114,Mumpuni Yuliarti,Driver Distribusi,Jakarta Pusat,2024-09-11,Active,
+EMP-0115,Michelle Sihotang,Staff Gudang,Manado,2020-12-27,Active,EMP-0114
+EMP-0116,"R. Adika Haryanti, M.Ak",Warehouse Associate,Yogyakarta,2019-10-06,On Leave,EMP-0150
+EMP-0117,Puti Belinda Nasyiah,Human Resources Officer,Manado,2021-08-21,Active,EMP-0130
+EMP-0118,Jono Saptono,Admin Staff,Jakarta Selatan,2025-05-22,Active,EMP-0197
+EMP-0119,Wardi Tampubolon,Apoteker,Yogyakarta,2019-06-12,Active,EMP-0117
+EMP-0120,Tasnim Prasasta,IT Support,Jakarta Selatan,2023-09-14,Active,EMP-0040
+EMP-0121,Intan Manullang,HR Admin,Yogyakarta,2025-05-04,Active,EMP-0025
+EMP-0122,Zahra Palastri,Inventory Control,Semarang,2021-12-04,Active,EMP-0144
+EMP-0123,"Ilsa Suryatmi, M.TI.",Pharmacist,Balikpapan,2022-07-10,Active,EMP-0109
+EMP-0124,Mulyanto Puspasari,Pharmacist,Medan,2023-06-10,Active,EMP-0148
+EMP-0125,Salimah Jailani,Driver,Balikpapan,2022-05-13,Active,EMP-0143
+EMP-0126,Eman Latupono,Customer Care,Semarang,2019-10-25,Active,EMP-0197
+EMP-0127,Paiman Puspasari,Sales Representative,Palembang,2025-04-25,Active,EMP-0008
+EMP-0128,Empluk Suryono,Warehouse Operator,Jakarta Selatan,2025-01-11,Active,EMP-0047
+EMP-0129,R.A. Tina Siregar,Staff Apoteker,Denpasar,2021-12-22,Active,EMP-0024
+EMP-0130,Mahfud Usada,Driver,Batam,2022-11-30,Active,EMP-0080
+EMP-0131,"Tgk. Ophelia Lestari, S.T.",Logistics Staff,Batam,2021-09-27,Active,EMP-0194
+EMP-0132,"Cut Cornelia Usada, S.Farm",Finance Officer,Medan,2020-10-08,Active,EMP-0114
+EMP-0133,"Tgk. Aurora Adriansyah, S.Psi",CS Officer,Manado,2025-02-03,Active,EMP-0073
+EMP-0134,"R.M. Makuta Saptono, S.E.",Staff QC,Medan,2024-11-17,Active,EMP-0154
+EMP-0135,"Maimunah Puspasari, S.Farm",Sales Associate,Balikpapan,2025-03-21,Active,EMP-0075
+EMP-0136,Dt. Balidin Hutagalung,Branch Manager,Batam,2020-02-29,Active,EMP-0137
+EMP-0137,"Eka Palastri, S.Gz",Driver Distribusi,Medan,2020-04-17,Active,EMP-0102
+EMP-0138,"dr. Restu Puspasari, S.E.I",Warehouse Staff,Malang,2025-03-16,Active,EMP-0081
+EMP-0139,Dian Gunarto,Driver Distribusi,Medan,2022-02-24,Active,EMP-0104
+EMP-0140,Karimah Gunarto,IT Staff,Bandung,2022-10-04,Active,EMP-0093
+EMP-0141,Fathonah Zulaika,Apoteker,Balikpapan,2021-12-17,Active,EMP-0080
+EMP-0142,Mulyanto Jailani,Staff Inventori,Palembang,2021-10-25,Active,EMP-0030
+EMP-0143,Victoria Purwanti,Rep Penjualan,Jakarta Selatan,2023-10-01,Active,EMP-0166
+EMP-0144,"drg. Raina Mangunsong, S.H.",Kepala Cabang,Jakarta Pusat,2019-01-15,Active,EMP-0040
+EMP-0145,"R. Wirda Nugroho, S.Farm",Finance Officer,Pekanbaru,2020-06-19,Active,EMP-0194
+EMP-0146,Cemani Sitorus,HR Admin,Medan,2020-10-23,Active,EMP-0160
+EMP-0147,"dr. Rama Winarsih, S.H.",QC Officer,Palembang,2025-03-09,On Leave,EMP-0071
+EMP-0148,Endah Kurniawan,QC Officer,Makassar,2025-04-16,Active,EMP-0015
+EMP-0149,Ani Halimah,Sales Associate,Jakarta Selatan,2019-11-05,Active,EMP-0158
+EMP-0150,Daliono Haryanti,Staff QC,Batam,2020-09-02,Active,EMP-0011
+EMP-0151,Ina Pradana,Staff Inventori,Jakarta Pusat,2023-02-21,Active,EMP-0016
+EMP-0152,Ajiono Wahyuni,Technical Support,Denpasar,2020-08-29,Active,EMP-0011
+EMP-0153,Heru Sitompul,Admin Cabang,Surabaya,2019-06-21,Active,EMP-0094
+EMP-0154,Zelaya Hidayat,BM,Semarang,2019-06-13,Active,EMP-0014
+EMP-0155,"T. Gara Yuniar, M.TI.",Finance Staff,Bandung,2021-10-19,Active,EMP-0073
+EMP-0156,Shania Nasyiah,Staff HR,Jakarta Selatan,2022-12-19,Active,EMP-0090
+EMP-0157,Ana Latupono,Stock Analyst,Batam,2023-07-23,Active,EMP-0144
+EMP-0158,Elma Prastuti,Technical Support,Malang,2020-09-25,Active,EMP-0190
+EMP-0159,Ani Kurniawan,Pharmacist,Manado,2020-10-27,Active,EMP-0093
+EMP-0160,drg. Jelita Sihotang,Driver,Batam,2023-08-16,Active,EMP-0036
+EMP-0161,Rachel Melani,Sales Associate,Surabaya,2022-09-22,Active,EMP-0190
+EMP-0162,Harsana Permata,Admin Staff,Pekanbaru,2021-10-13,Active,EMP-0153
+EMP-0163,Dodo Gunawan,Kepala Cabang,Surabaya,2020-03-18,Active,EMP-0043
+EMP-0164,"Maya Adriansyah, M.TI.",Admin Staff,Manado,2019-06-08,Active,EMP-0114
+EMP-0165,"Dr. Mahfud Winarsih, S.Kom",Staff Layanan Pelanggan,Bandung,2021-03-28,Active,EMP-0121
+EMP-0166,Mala Hidayat,CS Officer,Semarang,2022-06-04,Active,EMP-0119
+EMP-0167,"Viman Sitompul, M.Ak",Staff Apoteker,Bandung,2019-04-07,Active,EMP-0052
+EMP-0168,Salimah Maheswara,Staff HR,Bandung,2023-06-21,On Leave,EMP-0142
+EMP-0169,"Ifa Mayasari, S.Pd",Finance Admin,Medan,2019-10-12,Active,EMP-0070
+EMP-0170,"Hasan Simbolon, S.Sos",Store Manager,Semarang,2024-09-17,Active,EMP-0057
+EMP-0171,"Ida Puspasari, S.E.I",Administrative Assistant,Balikpapan,2025-01-05,Active,EMP-0096
+EMP-0172,Imam Widiastuti,Finance Officer,Jakarta Pusat,2020-04-17,Active,EMP-0167
+EMP-0173,Shania Natsir,Kepala Cabang,Surabaya,2021-12-23,Active,EMP-0179
+EMP-0174,Ir. Ilsa Waskita,Tenaga Penjual,Jakarta Selatan,2023-11-15,Active,
+EMP-0175,Dt. Gadang Suwarno,Staff Keuangan,Malang,2022-07-08,Active,EMP-0029
+EMP-0176,Irfan Prastuti,Staff Admin,Yogyakarta,2024-09-25,On Leave,EMP-0160
+EMP-0177,Hj. Janet Hastuti,Warehouse Staff,Makassar,2021-02-17,Active,EMP-0162
+EMP-0178,Maimunah Wulandari,Kepala Cabang,Jakarta Pusat,2023-11-22,Active,
+EMP-0179,Kajen Kusmawati,Sales Exec,Denpasar,2025-02-05,Active,EMP-0093
+EMP-0180,"KH. Oman Narpati, S.Pt",HR Officer,Malang,2021-03-18,Active,EMP-0096
+EMP-0181,Oliva Wijayanti,Finance Officer,Makassar,2019-10-14,Active,EMP-0161
+EMP-0182,"Lukman Sitorus, S.Pt",Human Resources Officer,Batam,2022-09-14,Active,EMP-0165
+EMP-0183,"R.A. Samiah Saragih, S.H.",IT Officer,Semarang,2020-06-07,Active,EMP-0035
+EMP-0184,"Sutan Cakrajiya Dongoran, S.Gz",Quality Control,Batam,2022-05-15,Active,EMP-0081
+EMP-0185,Jaswadi Suryatmi,Stock Analyst,Medan,2023-07-31,Active,EMP-0193
+EMP-0186,"Puti Mutia Agustina, M.Farm",Finance Staff,Makassar,2022-04-26,Active,EMP-0085
+EMP-0187,Nasim Winarno,Inventory Control,Surabaya,2021-02-24,Active,EMP-0099
+EMP-0188,Lalita Prasasta,Staff Admin,Balikpapan,2023-04-02,Active,EMP-0133
+EMP-0189,Marwata Ardianto,HR Officer,Malang,2020-12-13,Resigned,EMP-0047
+EMP-0190,"KH. Timbul Kurniawan, S.Farm",Technical Support,Yogyakarta,2022-05-17,Active,EMP-0115
+EMP-0191,Cecep Maryati,Admin Cabang,Denpasar,2019-01-02,Active,EMP-0187
+EMP-0192,Alika Puspita,BM,Medan,2021-06-15,Active,EMP-0015
+EMP-0193,Vero Maheswara,Admin Cabang,Pekanbaru,2022-08-12,Active,EMP-0008
+EMP-0194,Diana Hariyah,Staff Layanan Pelanggan,Palembang,2023-12-17,Resigned,EMP-0099
+EMP-0195,"Karta Purwanti, M.Ak",HR Officer,Bandung,2024-09-24,Active,EMP-0096
+EMP-0196,Usyi Handayani,Customer Service,Pekanbaru,2020-11-26,Active,EMP-0167
+EMP-0197,Drs. Maria Pudjiastuti,HR Officer,,2022-03-08,Active,EMP-0144
+EMP-0198,Endah Kusmawati,Inventory Control,Balikpapan,2022-10-04,Active,EMP-0178
+EMP-0199,Hana Prayoga,Staff Gudang,Manado,2021-08-20,Active,EMP-0045
+EMP-0200,"Hj. Ika Nurdiyanti, M.Kom.",HR Admin,Medan,2021-07-09,Active,EMP-0082

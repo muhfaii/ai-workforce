@@ -1,0 +1,216 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+// --- Shared enums -----------------------------------------------------
+
+// Single source of truth for the confidence signal (Section 4.7 / Clarity Layer).
+// Used by IdentityMatch, SkillGapFinding, and ActionPlan so confidence and
+// missing data can never be conflated (changelog fix #1).
+enum ClarityTier {
+  CONFIRMED   // Verified — comes from a trusted source
+  LIKELY      // Inferred (high) — strong pattern match
+  POSSIBLE    // Inferred (low) — weak or mixed signal
+  NO_DATA_YET // Unknown — not enough information
+}
+
+enum MatchStatus {
+  AUTO_MERGED
+  PENDING
+  CONFIRMED
+  REJECTED
+  SEPARATE_PERSON
+}
+
+enum VerifyQueueSourceType {
+  IDENTITY_MATCH
+  SKILL_GAP_FINDING
+}
+
+enum ActionPlanStatus {
+  PROPOSED
+  APPROVED
+  SENT_TO_BRANCH
+}
+
+// --- Core network structure ----------------------------------------------
+
+model Branch {
+  id             String   @id @default(cuid())
+  name           String
+  // Flips to true once identity resolution clears the Day 30 foundation
+  // threshold for this branch. Every downstream feature (Skill Radar,
+  // Branch Pulse) must check this server-side, not just hide UI for it.
+  foundationMet  Boolean  @default(false)
+  createdAt      DateTime @default(now())
+
+  sourceRecords      SourceRecord[]
+  employees          Employee[]
+  trustScoreSnapshot TrustScoreSnapshot?
+  skillGapFindings   SkillGapFinding[]
+  pulseScore         BranchPulseScore?
+  pulseAlerts        PulseAlert[]
+  roleMapEntries     RoleMapEntry[]
+}
+
+// --- Single View / identity resolution (Flow 2) --------------------------
+
+model Employee {
+  id        String   @id @default(cuid())
+  branchId  String
+  branch    Branch   @relation(fields: [branchId], references: [id])
+  fullName  String
+  roleTitle String?
+  createdAt DateTime @default(now())
+
+  sourceRecords  SourceRecord[]
+  identityMatches IdentityMatch[]
+  skillGapFindings SkillGapFinding[]
+}
+
+model SourceRecord {
+  id           String   @id @default(cuid())
+  branchId     String
+  branch       Branch   @relation(fields: [branchId], references: [id])
+  sourceSystem String   // e.g. "HRIS", "ATS"
+  rawFullName  String
+  rawRoleTitle String?
+  employeeId   String?  // set once merged into an Employee
+  employee     Employee? @relation(fields: [employeeId], references: [id])
+  createdAt    DateTime @default(now())
+
+  identityMatches IdentityMatch[]
+}
+
+// Candidate match between a SourceRecord and an Employee. High-confidence
+// matches auto-merge; low-confidence matches land in Verify Queue.
+model IdentityMatch {
+  id             String      @id @default(cuid())
+  sourceRecordId String
+  sourceRecord   SourceRecord @relation(fields: [sourceRecordId], references: [id])
+  employeeId     String?
+  employee       Employee?    @relation(fields: [employeeId], references: [id])
+  confidenceTier ClarityTier
+  status         MatchStatus @default(PENDING)
+  createdAt      DateTime    @default(now())
+  resolvedAt     DateTime?
+
+  verifyQueueItem VerifyQueueItem?
+}
+
+// Per-branch Verified / Inferred / Unknown completeness breakdown, which the
+// foundation-threshold check reads to flip Branch.foundationMet.
+model TrustScoreSnapshot {
+  id              String   @id @default(cuid())
+  branchId        String   @unique
+  branch          Branch   @relation(fields: [branchId], references: [id])
+  verifiedCount   Int
+  inferredCount   Int
+  unknownCount    Int
+  updatedAt       DateTime @updatedAt
+}
+
+// Standardized job taxonomy, admin-reviewed inside the Trust Score tab
+// (IA decision 2.2 — not its own nav item).
+model RoleMapEntry {
+  id            String   @id @default(cuid())
+  branchId      String
+  branch        Branch   @relation(fields: [branchId], references: [id])
+  rawTitle      String
+  standardTitle String?
+  signedOff     Boolean  @default(false)
+}
+
+// Curated required-skill list per role — the denominator for "how much of
+// this role has Skill Radar assessed" on the employee detail page. Read-only
+// reference data for now; no admin editing UI yet (same treatment Role Map's
+// crosswalk had before its own admin screen existed).
+model RoleSkillRequirement {
+  id        String @id @default(cuid())
+  roleTitle String
+  skillName String
+
+  @@unique([roleTitle, skillName])
+}
+
+// --- Skill Radar -----------------------------------------------------------
+
+model SkillGapFinding {
+  id             String      @id @default(cuid())
+  branchId       String
+  branch         Branch      @relation(fields: [branchId], references: [id])
+  employeeId     String
+  employee       Employee    @relation(fields: [employeeId], references: [id])
+  skillName      String
+  confidenceTier ClarityTier
+  disputed       Boolean     @default(false)
+  // Set when the branch manager confirms the finding ("Looks right").
+  confirmedAt    DateTime?
+  createdAt      DateTime    @default(now())
+
+  verifyQueueItem VerifyQueueItem?
+  actionPlans     ActionPlan[]
+}
+
+// --- Branch Pulse ------------------------------------------------------------
+
+model BranchPulseScore {
+  id         String   @id @default(cuid())
+  branchId   String   @unique
+  branch     Branch   @relation(fields: [branchId], references: [id])
+  score      Int
+  // Positive = up, negative = down, 0 = flat. UI renders this as a neutral
+  // directional arrow, never a color (changelog fix #2).
+  trendDelta Int
+  updatedAt  DateTime @updatedAt
+}
+
+model PulseAlert {
+  id        String   @id @default(cuid())
+  branchId  String
+  branch    Branch   @relation(fields: [branchId], references: [id])
+  reason    String
+  tier      ClarityTier
+  createdAt DateTime @default(now())
+}
+
+// --- Verify Queue ------------------------------------------------------------
+
+// Polymorphic pointer to whatever needs human review. Created automatically
+// when a branch manager disputes a finding inline (IA decision 2.2) — branch
+// managers never see this model directly.
+model VerifyQueueItem {
+  id         String                @id @default(cuid())
+  sourceType VerifyQueueSourceType
+  createdAt  DateTime              @default(now())
+
+  identityMatchId    String?          @unique
+  identityMatch      IdentityMatch?   @relation(fields: [identityMatchId], references: [id])
+  skillGapFindingId  String?          @unique
+  skillGapFinding     SkillGapFinding? @relation(fields: [skillGapFindingId], references: [id])
+}
+
+// --- Action Plan (Phase 2, gated) --------------------------------------------
+
+model ActionPlan {
+  id                String            @id @default(cuid())
+  skillGapFindingId String
+  skillGapFinding   SkillGapFinding   @relation(fields: [skillGapFindingId], references: [id])
+  decisionStatement String
+  // Scoped to employees with complete records only for this decision —
+  // never implies anything about incomplete-data employees.
+  confidenceTier    ClarityTier
+  // Completeness fraction scoped to *this decision*, never branch-wide.
+  completeCount     Int
+  totalCount        Int
+  status            ActionPlanStatus  @default(PROPOSED)
+  createdAt         DateTime          @default(now())
+}

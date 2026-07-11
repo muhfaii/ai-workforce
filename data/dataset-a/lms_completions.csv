@@ -1,0 +1,196 @@
+employee_id,course_name,completion_date,status
+EMP-0001,HRIS System Training,2022-05-30,Completed
+EMP-0001,Recruitment Best Practices,2024-12-12,Completed
+EMP-0002,QC Auditing Standards,2024-05-01,In Progress
+EMP-0007,Drug Safety Update 2024,2026-03-28,Completed
+EMP-0011,Helpdesk Fundamentals,2025-10-29,Completed
+EMP-0012,Route Optimization Basics,2024-06-16,Completed
+EMP-0014,Drug Safety Update 2024,2023-01-07,Completed
+EMP-0014,Pharma Compliance Refresher,2023-11-08,Completed
+EMP-0015,Warehouse Safety Basics,2026-04-11,Completed
+EMP-0016,Inventory Systems Intro,2026-05-21,Completed
+EMP-0017,Helpdesk Fundamentals,2025-01-06,In Progress
+EMP-0017,Network Troubleshooting 101,2025-08-17,Completed
+EMP-0018,QC Auditing Standards,2026-04-20,Completed
+EMP-0024,P&L for Managers,2024-07-12,In Progress
+EMP-0024,Leadership Essentials,2024-06-05,Completed
+EMP-0026,Customer Handling Excellence,2026-05-17,Completed
+EMP-0027,Route Optimization Basics,2025-10-20,Completed
+EMP-0029,Regulatory Compliance Update,2026-04-17,In Progress
+EMP-0030,Network Troubleshooting 101,2022-11-17,Completed
+EMP-0032,Defensive Driving Course,2025-05-07,Completed
+EMP-0032,Route Optimization Basics,2026-05-11,Completed
+EMP-0035,CRM 101,2023-03-07,Completed
+EMP-0035,Sales Fundamentals,2023-03-10,In Progress
+EMP-0035,Advanced Negotiation Workshop,2025-08-15,Completed
+EMP-0038,QC Auditing Standards,2023-01-07,Completed
+EMP-0039,Recruitment Best Practices,2023-10-24,Completed
+EMP-0039,HRIS System Training,2023-12-27,Completed
+EMP-0040,HRIS System Training,2022-09-20,Completed
+EMP-0040,Recruitment Best Practices,2022-07-24,Completed
+EMP-0041,P&L for Managers,2024-09-22,In Progress
+EMP-0043,P&L for Managers,2026-01-25,Completed
+EMP-0044,Helpdesk Fundamentals,2024-10-24,Completed
+EMP-0045,Drug Safety Update 2024,2025-02-02,Completed
+EMP-0045,Pharma Compliance Refresher,2026-01-22,In Progress
+EMP-0046,CRM 101,2022-12-26,Completed
+EMP-0046,Customer Handling Excellence,2023-07-29,Completed
+EMP-0047,Forklift Certification,2026-02-11,Completed
+EMP-0048,Recruitment Best Practices,2025-04-06,In Progress
+EMP-0049,Office Productivity Suite,2025-10-17,Completed
+EMP-0050,Demand Forecasting Basics,2025-10-02,Completed
+EMP-0050,Excel Advanced Techniques,2026-04-15,Completed
+EMP-0052,HRIS System Training,2025-07-13,Completed
+EMP-0053,Leadership Essentials,2025-04-25,Completed
+EMP-0055,Route Optimization Basics,2024-01-05,Completed
+EMP-0057,Excel Advanced Techniques,2024-01-27,Completed
+EMP-0060,Network Troubleshooting 101,2024-07-20,Completed
+EMP-0060,Helpdesk Fundamentals,2022-03-23,Completed
+EMP-0062,Excel Advanced Techniques,2026-01-01,In Progress
+EMP-0062,Demand Forecasting Basics,2025-12-21,Completed
+EMP-0063,Sales Fundamentals,2024-08-11,Completed
+EMP-0063,Advanced Negotiation Workshop,2025-05-13,In Progress
+EMP-0064,Customer Handling Excellence,2024-06-19,Completed
+EMP-0066,Pharma Compliance Refresher,2023-01-18,Completed
+EMP-0066,Drug Safety Update 2024,2024-01-12,Completed
+EMP-0067,Network Troubleshooting 101,2024-09-13,In Progress
+EMP-0067,Helpdesk Fundamentals,2024-09-08,Completed
+EMP-0068,QC Auditing Standards,2022-03-30,Completed
+EMP-0068,Regulatory Compliance Update,2025-03-20,Completed
+EMP-0070,Defensive Driving Course,2024-10-17,Completed
+EMP-0071,Demand Forecasting Basics,2022-06-25,Completed
+EMP-0071,Excel Advanced Techniques,2024-07-08,In Progress
+EMP-0072,Demand Forecasting Basics,2026-01-27,In Progress
+EMP-0073,Drug Safety Update 2024,2025-04-12,Completed
+EMP-0074,QC Auditing Standards,2024-02-14,In Progress
+EMP-0077,Customer Handling Excellence,2025-04-19,In Progress
+EMP-0077,CRM 101,2024-11-28,Completed
+EMP-0079,Drug Safety Update 2024,2025-09-19,In Progress
+EMP-0080,CRM 101,2025-12-14,In Progress
+EMP-0082,Advanced Negotiation Workshop,2024-05-21,Completed
+EMP-0082,Sales Fundamentals,2023-06-06,In Progress
+EMP-0083,Drug Safety Update 2024,2025-05-10,In Progress
+EMP-0086,Pharma Compliance Refresher,2024-11-30,Completed
+EMP-0087,Regulatory Compliance Update,2025-12-22,Completed
+EMP-0089,CRM 101,2025-08-12,Completed
+EMP-0089,Customer Handling Excellence,2025-10-16,Completed
+EMP-0090,Pharma Compliance Refresher,2025-02-19,In Progress
+EMP-0090,Drug Safety Update 2024,2023-06-04,Completed
+EMP-0091,Recruitment Best Practices,2024-04-05,In Progress
+EMP-0091,HRIS System Training,2023-11-18,Completed
+EMP-0093,QC Auditing Standards,2024-03-07,Completed
+EMP-0093,Regulatory Compliance Update,2022-07-06,Completed
+EMP-0094,Advanced Negotiation Workshop,2024-04-11,Completed
+EMP-0094,Sales Fundamentals,2024-11-18,Completed
+EMP-0094,CRM 101,2026-03-21,Completed
+EMP-0095,Inventory Systems Intro,2025-12-28,Completed
+EMP-0095,Forklift Certification,2026-05-04,Completed
+EMP-0096,Pharma Compliance Refresher,2026-05-31,Completed
+EMP-0096,Drug Safety Update 2024,2024-07-29,Completed
+EMP-0097,Defensive Driving Course,2025-10-12,Completed
+EMP-0098,Leadership Essentials,2022-06-27,Completed
+EMP-0099,Inventory Systems Intro,2025-09-27,Completed
+EMP-0099,Forklift Certification,2025-11-24,Completed
+EMP-0100,Warehouse Safety Basics,2025-10-31,Completed
+EMP-0101,CRM 101,2023-07-21,Completed
+EMP-0101,Advanced Negotiation Workshop,2025-05-26,Completed
+EMP-0101,Sales Fundamentals,2024-07-20,In Progress
+EMP-0102,Defensive Driving Course,2025-11-12,Completed
+EMP-0102,Route Optimization Basics,2026-01-05,Completed
+EMP-0103,Customer Handling Excellence,2024-11-24,In Progress
+EMP-0103,CRM 101,2025-08-11,In Progress
+EMP-0104,Advanced Negotiation Workshop,2023-05-28,In Progress
+EMP-0104,CRM 101,2023-11-26,Completed
+EMP-0106,Customer Handling Excellence,2025-12-26,Completed
+EMP-0107,QC Auditing Standards,2025-07-31,Completed
+EMP-0107,Regulatory Compliance Update,2025-05-12,In Progress
+EMP-0108,Recruitment Best Practices,2025-10-16,Completed
+EMP-0108,HRIS System Training,2025-06-13,Completed
+EMP-0109,Defensive Driving Course,2025-02-14,Completed
+EMP-0109,Route Optimization Basics,2023-08-23,Completed
+EMP-0110,Pharma Compliance Refresher,2025-05-12,Completed
+EMP-0111,Sales Fundamentals,2023-03-10,Completed
+EMP-0111,CRM 101,2026-04-22,In Progress
+EMP-0112,Sales Fundamentals,2026-01-31,Completed
+EMP-0112,Advanced Negotiation Workshop,2025-09-22,Completed
+EMP-0112,CRM 101,2025-09-20,Completed
+EMP-0113,Excel Advanced Techniques,2025-04-25,Completed
+EMP-0113,Demand Forecasting Basics,2026-02-21,In Progress
+EMP-0114,Route Optimization Basics,2025-10-19,Completed
+EMP-0115,Inventory Systems Intro,2024-11-27,In Progress
+EMP-0118,Office Productivity Suite,2025-11-23,Completed
+EMP-0118,Document Management Basics,2025-08-25,Completed
+EMP-0120,Network Troubleshooting 101,2025-02-05,In Progress
+EMP-0120,Helpdesk Fundamentals,2024-04-16,In Progress
+EMP-0121,HRIS System Training,2025-09-24,In Progress
+EMP-0121,Recruitment Best Practices,2025-08-04,Completed
+EMP-0122,Demand Forecasting Basics,2026-01-16,Completed
+EMP-0123,Drug Safety Update 2024,2023-05-04,Completed
+EMP-0123,Pharma Compliance Refresher,2025-03-04,Completed
+EMP-0125,Route Optimization Basics,2023-10-08,Completed
+EMP-0125,Defensive Driving Course,2024-08-05,Completed
+EMP-0126,Customer Handling Excellence,2023-06-05,In Progress
+EMP-0127,Advanced Negotiation Workshop,2026-05-11,Completed
+EMP-0129,Drug Safety Update 2024,2024-04-23,Completed
+EMP-0129,Pharma Compliance Refresher,2023-12-21,Completed
+EMP-0130,Route Optimization Basics,2024-11-26,Completed
+EMP-0131,Inventory Systems Intro,2022-06-10,In Progress
+EMP-0131,Forklift Certification,2025-06-10,Completed
+EMP-0132,Excel Advanced Techniques,2025-08-04,Completed
+EMP-0133,Customer Handling Excellence,2025-04-26,Completed
+EMP-0133,CRM 101,2025-05-30,Completed
+EMP-0137,Route Optimization Basics,2026-03-12,In Progress
+EMP-0137,Defensive Driving Course,2024-04-27,Completed
+EMP-0140,Helpdesk Fundamentals,2023-10-12,In Progress
+EMP-0140,Network Troubleshooting 101,2023-06-03,Completed
+EMP-0142,Demand Forecasting Basics,2026-04-28,In Progress
+EMP-0143,Sales Fundamentals,2024-06-25,Completed
+EMP-0145,Financial Reporting Standards,2023-05-22,Completed
+EMP-0145,Excel Advanced Techniques,2024-06-26,Completed
+EMP-0147,QC Auditing Standards,2026-02-11,Completed
+EMP-0148,Regulatory Compliance Update,2026-01-17,Completed
+EMP-0148,QC Auditing Standards,2026-01-21,In Progress
+EMP-0150,Regulatory Compliance Update,2025-07-16,In Progress
+EMP-0151,Excel Advanced Techniques,2026-03-02,Completed
+EMP-0151,Demand Forecasting Basics,2023-08-23,In Progress
+EMP-0153,Document Management Basics,2022-01-22,Completed
+EMP-0154,P&L for Managers,2023-08-11,In Progress
+EMP-0155,Financial Reporting Standards,2022-01-19,In Progress
+EMP-0155,Excel Advanced Techniques,2023-08-23,Completed
+EMP-0156,Recruitment Best Practices,2026-02-09,In Progress
+EMP-0156,HRIS System Training,2025-03-06,Completed
+EMP-0158,Network Troubleshooting 101,2023-06-23,Completed
+EMP-0158,Helpdesk Fundamentals,2024-05-14,Completed
+EMP-0159,Drug Safety Update 2024,2024-04-25,Completed
+EMP-0159,Pharma Compliance Refresher,2022-05-21,Completed
+EMP-0162,Document Management Basics,2023-01-20,Completed
+EMP-0162,Office Productivity Suite,2022-02-09,Completed
+EMP-0164,Office Productivity Suite,2023-08-01,Completed
+EMP-0166,Customer Handling Excellence,2022-12-05,Completed
+EMP-0169,Financial Reporting Standards,2025-11-28,Completed
+EMP-0169,Excel Advanced Techniques,2023-11-08,Completed
+EMP-0170,Leadership Essentials,2025-06-16,In Progress
+EMP-0172,Financial Reporting Standards,2024-02-21,Completed
+EMP-0174,Advanced Negotiation Workshop,2026-01-12,In Progress
+EMP-0176,Document Management Basics,2024-12-30,Completed
+EMP-0177,Forklift Certification,2025-07-12,Completed
+EMP-0177,Inventory Systems Intro,2026-03-06,Completed
+EMP-0177,Warehouse Safety Basics,2023-06-03,In Progress
+EMP-0178,P&L for Managers,2026-05-18,Completed
+EMP-0179,Sales Fundamentals,2025-05-14,In Progress
+EMP-0184,QC Auditing Standards,2025-08-17,In Progress
+EMP-0185,Excel Advanced Techniques,2024-01-30,Completed
+EMP-0188,Office Productivity Suite,2025-03-30,Completed
+EMP-0189,Recruitment Best Practices,2024-09-26,Completed
+EMP-0191,Document Management Basics,2022-02-13,In Progress
+EMP-0191,Office Productivity Suite,2024-01-04,Completed
+EMP-0194,CRM 101,2025-07-19,Completed
+EMP-0194,Customer Handling Excellence,2025-06-25,Completed
+EMP-0196,Customer Handling Excellence,2024-12-23,Completed
+EMP-0197,HRIS System Training,2022-03-09,In Progress
+EMP-0197,Recruitment Best Practices,2026-04-18,Completed
+EMP-0198,Demand Forecasting Basics,2023-02-10,In Progress
+EMP-0198,Excel Advanced Techniques,2023-10-27,In Progress
+EMP-0199,Inventory Systems Intro,2023-08-03,Completed
+EMP-0200,Recruitment Best Practices,2024-12-07,Completed
+EMP-0200,HRIS System Training,2022-03-31,Completed
