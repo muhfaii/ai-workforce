@@ -1,19 +1,10 @@
-import Link from "next/link";
 import { ShieldCheck, Layers, Inbox, Gauge } from "lucide-react";
 import type { Metadata } from "next";
 import { loadDatasetB } from "@/lib/demo/load";
 
 export const metadata: Metadata = { title: "Clean — resolved decision output" };
 import { buildEmployeeDecisions } from "@/lib/demo/derive";
-import { ClarityBadge } from "@/components/clarity/clarity-badge";
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from "@/components/ui/table";
+import { DecisionTable } from "./decision-table";
 
 export default function DemoCleanPage() {
   const { master, skillsResolved } = loadDatasetB();
@@ -26,9 +17,6 @@ export default function DemoCleanPage() {
   ).length;
   const noDataTotal = decisions.filter((d) => d.skillSummary.noDataYet).length;
   const meanConfidence = decisions.reduce((s, d) => s + d.overallScore, 0) / decisions.length;
-
-  const flaggedOnly = decisions.filter((d) => d.flagged);
-  const notFlagged = decisions.filter((d) => !d.flagged);
 
   return (
     <div className="mx-auto flex max-w-5xl flex-col gap-8 p-8">
@@ -58,67 +46,10 @@ export default function DemoCleanPage() {
       </section>
 
       <section className="flex flex-col gap-3">
-        <h2 className="text-sm font-semibold">
-          Flagged for human review ({flaggedOnly.length} of {decisions.length})
-        </h2>
-        <DecisionTable rows={flaggedOnly} showReasons />
-      </section>
-
-      <section className="flex flex-col gap-3">
-        <h2 className="text-sm font-semibold">
-          Not flagged ({notFlagged.length} of {decisions.length})
-        </h2>
-        <DecisionTable rows={notFlagged} showReasons={false} />
+        <h2 className="text-sm font-semibold">All employees ({decisions.length})</h2>
+        <DecisionTable rows={decisions} />
       </section>
     </div>
-  );
-}
-
-function DecisionTable({
-  rows,
-  showReasons,
-}: {
-  rows: ReturnType<typeof buildEmployeeDecisions>;
-  showReasons: boolean;
-}) {
-  return (
-    <Table>
-      <TableHeader>
-        <TableRow>
-          <TableHead>Employee</TableHead>
-          <TableHead>Role</TableHead>
-          <TableHead>Confidence</TableHead>
-          <TableHead>Skill data</TableHead>
-          {showReasons && <TableHead>Review reasons</TableHead>}
-        </TableRow>
-      </TableHeader>
-      <TableBody>
-        {rows.map((d) => (
-          <TableRow key={d.id}>
-            <TableCell>
-              <Link href={`/demo/clean/${d.id}`} className="font-medium hover:underline">
-                {d.fullName}
-              </Link>
-              <span className="block text-xs text-muted-foreground">{d.branch}</span>
-            </TableCell>
-            <TableCell>{d.standardizedRole}</TableCell>
-            <TableCell>
-              <ClarityBadge tier={d.tier} showLabel={false} />
-            </TableCell>
-            <TableCell className="text-xs text-muted-foreground">
-              {d.skillSummary.noDataYet
-                ? "No data yet"
-                : `${d.skillSummary.verified} verified, ${d.skillSummary.inferred} inferred`}
-            </TableCell>
-            {showReasons && (
-              <TableCell className="text-xs text-muted-foreground">
-                {d.reviewReasons.join("; ")}
-              </TableCell>
-            )}
-          </TableRow>
-        ))}
-      </TableBody>
-    </Table>
   );
 }
 

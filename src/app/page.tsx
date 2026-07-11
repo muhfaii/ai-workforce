@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { Button } from "@/components/ui/button";
 import { chooseHr, chooseBranchManager } from "./actions/persona";
+import { getPersona } from "@/lib/session";
 
 export const metadata: Metadata = { title: "Choose a persona" };
 
@@ -12,6 +14,14 @@ export const metadata: Metadata = { title: "Choose a persona" };
 export const dynamic = "force-dynamic";
 
 export default async function PersonaPickerPage() {
+  // "App home" (this route) is linked from every /demo/* screen. Once a
+  // persona cookie is already set, send visitors straight to their
+  // dashboard instead of making them pick again — the picker is only for
+  // the first visit or after switchPersona() clears the cookie.
+  const persona = await getPersona();
+  if (persona?.role === "HR") redirect("/hr");
+  if (persona?.role === "BRANCH_MANAGER") redirect("/branch");
+
   const branches = await prisma.branch.findMany({
     orderBy: { name: "asc" },
     select: { id: true, name: true },

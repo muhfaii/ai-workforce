@@ -1,15 +1,7 @@
-import Link from "next/link";
 import { Database, Users, AlertTriangle, Inbox } from "lucide-react";
 import type { Metadata } from "next";
 import { loadDatasetA } from "@/lib/demo/load";
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from "@/components/ui/table";
+import { MessyTable, type MessyRow } from "./messy-table";
 
 export const metadata: Metadata = { title: "Messy — raw source exports" };
 
@@ -20,6 +12,21 @@ export default function DemoMessyPage() {
   const blankSkillCount = skills.filter(
     (r) => !r.skill_1 && !r.skill_2 && !r.skill_3 && !r.skill_4
   ).length;
+
+  const rows: MessyRow[] = hris.map((row) => {
+    const skillRow = skillsByEmployee.get(row.employee_id);
+    const rawSkills = skillRow
+      ? [skillRow.skill_1, skillRow.skill_2, skillRow.skill_3, skillRow.skill_4].filter(Boolean)
+      : [];
+    return {
+      employeeId: row.employee_id,
+      fullName: row.full_name,
+      jobTitle: row.job_title,
+      branch: row.branch,
+      status: row.employee_status,
+      rawSkills,
+    };
+  });
 
   return (
     <div className="mx-auto flex max-w-5xl flex-col gap-8 p-8">
@@ -46,54 +53,7 @@ export default function DemoMessyPage() {
 
       <section className="flex flex-col gap-3">
         <h2 className="text-sm font-semibold">Raw HRIS export ({hris.length} rows)</h2>
-        {/* Dashed border + monospace raw values — signals "unprocessed data
-            dump" visually, not just in the copy, to contrast with the clean
-            page's normal-weight, solid-bordered table. */}
-        <div className="rounded-md border border-dashed p-1">
-          <Table>
-            <TableHeader>
-              <TableRow>
-                <TableHead>Employee ID</TableHead>
-                <TableHead>Name</TableHead>
-                <TableHead>Job title (raw)</TableHead>
-                <TableHead>Branch</TableHead>
-                <TableHead>Status</TableHead>
-                <TableHead>Skill fields</TableHead>
-              </TableRow>
-            </TableHeader>
-            <TableBody>
-              {hris.map((row) => {
-                const skillRow = skillsByEmployee.get(row.employee_id);
-                const rawSkills = skillRow
-                  ? [skillRow.skill_1, skillRow.skill_2, skillRow.skill_3, skillRow.skill_4].filter(Boolean)
-                  : [];
-                return (
-                  <TableRow key={row.employee_id}>
-                    <TableCell className="font-mono text-xs text-muted-foreground">
-                      {row.employee_id}
-                    </TableCell>
-                    <TableCell>
-                      <Link
-                        href={`/demo/clean/${row.employee_id}`}
-                        className="font-medium hover:underline"
-                      >
-                        {row.full_name}
-                      </Link>
-                    </TableCell>
-                    <TableCell className="font-mono text-xs">{row.job_title}</TableCell>
-                    <TableCell className="font-mono text-xs">
-                      {row.branch || "(blank)"}
-                    </TableCell>
-                    <TableCell>{row.employee_status}</TableCell>
-                    <TableCell className="font-mono text-xs text-muted-foreground">
-                      {rawSkills.length > 0 ? rawSkills.join(", ") : "(blank)"}
-                    </TableCell>
-                  </TableRow>
-                );
-              })}
-            </TableBody>
-          </Table>
-        </div>
+        <MessyTable rows={rows} />
       </section>
     </div>
   );
